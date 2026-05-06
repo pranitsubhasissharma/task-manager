@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanban Board</title>
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Kanban Board</h1>
+
+  <div class="board">
+
+    <!-- TO DO -->
+    <div class="column" ondrop="drop(event)" ondragover="allowDrop(event)">
+      <h2>To Do</h2>
+
+      <div class="task" draggable="true" ondragstart="drag(event)" id="task1">
+        Complete HTML
+      </div>
+
+      <div class="add-task">
+        <input type="text" placeholder="New Task" class="task-input">
+        <button onclick="addTask(this)">Add</button>
+      </div>
+    </div>
+
+    <!-- IN PROGRESS -->
+    <div class="column" ondrop="drop(event)" ondragover="allowDrop(event)">
+      <h2>In Progress</h2>
+
+      <div class="task" draggable="true" ondragstart="drag(event)" id="task2">
+        Learn JavaScript
+      </div>
+
+      <div class="add-task">
+        <input type="text" placeholder="New Task" class="task-input">
+        <button onclick="addTask(this)">Add</button>
+      </div>
+    </div>
+
+    <!-- DONE -->
+    <div class="column" ondrop="drop(event)" ondragover="allowDrop(event)">
+      <h2>Done</h2>
+
+      <div class="task" draggable="true" ondragstart="drag(event)" id="task3">
+        Setup Project
+      </div>
+
+      <div class="add-task">
+        <input type="text" placeholder="New Task" class="task-input">
+        <button onclick="addTask(this)">Add</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+
+</body>
+</html>
